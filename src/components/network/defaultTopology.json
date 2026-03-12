@@ -1,0 +1,806 @@
+{
+  "nodes": [
+    {
+      "id": "internet",
+      "type": "networkNode",
+      "position": {
+        "x": 2170,
+        "y": 0
+      },
+      "data": {
+        "label": "Primary Internet Gateway (ISP Uplink)",
+        "type": "internet",
+        "icon": "globe",
+        "details": [
+          "Main Fiber Uplink"
+        ]
+      },
+      "measured": {
+        "width": 284,
+        "height": 116
+      }
+    },
+    {
+      "id": "optix",
+      "type": "networkNode",
+      "position": {
+        "x": 3350,
+        "y": 220
+      },
+      "data": {
+        "label": "Optix Fiber (CEO Path)",
+        "type": "internet",
+        "icon": "globe",
+        "details": [
+          "Isolated ISP"
+        ]
+      },
+      "measured": {
+        "width": 181,
+        "height": 116
+      }
+    },
+    {
+      "id": "mikrotik",
+      "type": "networkNode",
+      "position": {
+        "x": 3350,
+        "y": 440
+      },
+      "data": {
+        "label": "MikroTik Cloud Core Router",
+        "type": "router",
+        "icon": "router",
+        "details": [
+          "CEO Network Controller"
+        ]
+      },
+      "measured": {
+        "width": 213,
+        "height": 116
+      }
+    },
+    {
+      "id": "ceo-switch",
+      "type": "networkNode",
+      "position": {
+        "x": 3698.272656595666,
+        "y": 381.38187472346715
+      },
+      "data": {
+        "label": "Managed L2 Access Switch",
+        "type": "switch",
+        "icon": "network",
+        "details": [
+          "CEO Room"
+        ]
+      },
+      "measured": {
+        "width": 212,
+        "height": 116
+      },
+      "selected": false,
+      "dragging": false
+    },
+    {
+      "id": "unifi-ap",
+      "type": "networkNode",
+      "position": {
+        "x": 3924.649883382849,
+        "y": 650.4566581528564
+      },
+      "data": {
+        "label": "UniFi AC Pro Access Point",
+        "type": "ap",
+        "icon": "wifi",
+        "details": [
+          "Wireless Office"
+        ]
+      },
+      "measured": {
+        "width": 202,
+        "height": 116
+      },
+      "selected": false,
+      "dragging": false
+    },
+    {
+      "id": "ceo-devices",
+      "type": "networkNode",
+      "position": {
+        "x": 4117.782902040446,
+        "y": 936.9450744120292
+      },
+      "data": {
+        "label": "Executive Devices",
+        "type": "user",
+        "icon": "monitor",
+        "details": [
+          "Stationary & Mobile"
+        ]
+      },
+      "measured": {
+        "width": 150,
+        "height": 116
+      },
+      "selected": false,
+      "dragging": false
+    },
+    {
+      "id": "transworld",
+      "type": "networkNode",
+      "position": {
+        "x": 1155,
+        "y": 220
+      },
+      "data": {
+        "label": "Transworld Fiber Link",
+        "type": "internet",
+        "icon": "globe",
+        "details": [
+          "Main Office ISP"
+        ]
+      },
+      "measured": {
+        "width": 173,
+        "height": 116
+      }
+    },
+    {
+      "id": "pfsense",
+      "type": "networkNode",
+      "position": {
+        "x": 1155,
+        "y": 440
+      },
+      "data": {
+        "label": "pfSense Enterprise Firewall",
+        "type": "firewall",
+        "icon": "shield",
+        "details": [
+          "Traffic Controller"
+        ]
+      },
+      "measured": {
+        "width": 212,
+        "height": 116
+      }
+    },
+    {
+      "id": "cisco-1000",
+      "type": "networkNode",
+      "position": {
+        "x": 1155,
+        "y": 660
+      },
+      "data": {
+        "label": "Cisco Catalyst 1000 Series",
+        "type": "switch",
+        "icon": "network",
+        "details": [
+          "Primary Distribution"
+        ]
+      },
+      "measured": {
+        "width": 209,
+        "height": 116
+      }
+    },
+    {
+      "id": "ruckus-controller",
+      "type": "networkNode",
+      "position": {
+        "x": 0,
+        "y": 880
+      },
+      "data": {
+        "label": "Ruckus ZoneDirector Controller",
+        "type": "controller",
+        "icon": "settings",
+        "details": [
+          "WLAN Management"
+        ]
+      },
+      "measured": {
+        "width": 241,
+        "height": 116
+      }
+    },
+    {
+      "id": "4948-1",
+      "type": "networkNode",
+      "position": {
+        "x": 330,
+        "y": 880
+      },
+      "data": {
+        "label": "Cisco Catalyst 4948E (Core-01)",
+        "type": "switch",
+        "icon": "network",
+        "details": [
+          "Core Switching"
+        ]
+      },
+      "measured": {
+        "width": 244,
+        "height": 116
+      }
+    },
+    {
+      "id": "4948-2",
+      "type": "networkNode",
+      "position": {
+        "x": 692.308093994778,
+        "y": 878.4495213228895
+      },
+      "data": {
+        "label": "Cisco Catalyst 4948E (Core-02)",
+        "type": "switch",
+        "icon": "network",
+        "details": [
+          "Core Redundancy"
+        ]
+      },
+      "measured": {
+        "width": 246,
+        "height": 116
+      },
+      "selected": false,
+      "dragging": false
+    },
+    {
+      "id": "2960-1",
+      "type": "networkNode",
+      "position": {
+        "x": 1503.284167657366,
+        "y": 916.7358202108102
+      },
+      "data": {
+        "label": "Cisco Catalyst 2960-X (Access-01)",
+        "type": "switch",
+        "icon": "network",
+        "details": [
+          "CCTV VLAN"
+        ]
+      },
+      "measured": {
+        "width": 266,
+        "height": 116
+      },
+      "selected": false,
+      "dragging": false
+    },
+    {
+      "id": "2960-2",
+      "type": "networkNode",
+      "position": {
+        "x": 1282.0788878710173,
+        "y": 1115.6159512321854
+      },
+      "data": {
+        "label": "Cisco Catalyst 2960-X (Access-02)",
+        "type": "switch",
+        "icon": "network",
+        "details": [
+          "CCTV VLAN"
+        ]
+      },
+      "measured": {
+        "width": 268,
+        "height": 116
+      },
+      "selected": false,
+      "dragging": false
+    },
+    {
+      "id": "2960-3",
+      "type": "networkNode",
+      "position": {
+        "x": 3299.506593508188,
+        "y": 759.9066546415014
+      },
+      "data": {
+        "label": "Cisco Catalyst 2960-X (Access-03)",
+        "type": "switch",
+        "icon": "network",
+        "details": [
+          "Server Access"
+        ]
+      },
+      "measured": {
+        "width": 269,
+        "height": 116
+      },
+      "selected": false,
+      "dragging": false
+    },
+    {
+      "id": "2960-4",
+      "type": "networkNode",
+      "position": {
+        "x": 1033.2397464392225,
+        "y": 933.8963867042825
+      },
+      "data": {
+        "label": "Cisco Catalyst 2960-X (Access-04)",
+        "type": "switch",
+        "icon": "network",
+        "details": [
+          "Backup Access"
+        ]
+      },
+      "measured": {
+        "width": 269,
+        "height": 116
+      },
+      "selected": false,
+      "dragging": false
+    },
+    {
+      "id": "2960-5",
+      "type": "networkNode",
+      "position": {
+        "x": 2057.296199051776,
+        "y": 830.9942950400203
+      },
+      "data": {
+        "label": "Cisco Catalyst 2960-X (Access-05)",
+        "type": "switch",
+        "icon": "network",
+        "details": [
+          "Camera Access"
+        ]
+      },
+      "measured": {
+        "width": 268,
+        "height": 116
+      },
+      "selected": false,
+      "dragging": false
+    },
+    {
+      "id": "ruckus-aps-5",
+      "type": "networkNode",
+      "position": {
+        "x": -305.98190697337236,
+        "y": 878.6513864447943
+      },
+      "data": {
+        "label": "Ruckus Unleashed AP Cluster",
+        "type": "ap",
+        "icon": "wifi",
+        "details": [
+          "5 x Managed APs"
+        ]
+      },
+      "measured": {
+        "width": 228,
+        "height": 116
+      },
+      "selected": false,
+      "dragging": false
+    },
+    {
+      "id": "office-user",
+      "type": "networkNode",
+      "position": {
+        "x": 1058.554277825649,
+        "y": 1625.4617136530123
+      },
+      "data": {
+        "label": "General Office Staff Subnet",
+        "type": "user",
+        "icon": "users",
+        "details": [
+          "VLAN-10 Office"
+        ]
+      },
+      "measured": {
+        "width": 214,
+        "height": 116
+      },
+      "selected": false,
+      "dragging": false
+    },
+    {
+      "id": "nvr1",
+      "type": "networkNode",
+      "position": {
+        "x": 1844.8779475626386,
+        "y": 1377.520710031635
+      },
+      "data": {
+        "label": "Hikvision 32-Ch Enterprise NVR (Rack-01)",
+        "type": "nvr",
+        "icon": "video",
+        "details": [
+          "Primary Storage"
+        ]
+      },
+      "measured": {
+        "width": 313,
+        "height": 116
+      },
+      "selected": false,
+      "dragging": false
+    },
+    {
+      "id": "nvr2",
+      "type": "networkNode",
+      "position": {
+        "x": 2309.7119959453976,
+        "y": 1394.5845998393777
+      },
+      "data": {
+        "label": "Hikvision 32-Ch Enterprise NVR (Rack-02)",
+        "type": "nvr",
+        "icon": "video",
+        "details": [
+          "Redundant Storage"
+        ]
+      },
+      "measured": {
+        "width": 315,
+        "height": 116
+      },
+      "selected": false,
+      "dragging": false
+    },
+    {
+      "id": "proxmox",
+      "type": "networkNode",
+      "position": {
+        "x": 2509.9902698956785,
+        "y": 1106.32345786688
+      },
+      "data": {
+        "label": "Proxmox VE Virtualization Cluster",
+        "type": "server",
+        "icon": "server",
+        "details": [
+          "High-Availability Cluster"
+        ]
+      },
+      "measured": {
+        "width": 254,
+        "height": 116
+      },
+      "selected": false,
+      "dragging": false
+    },
+    {
+      "id": "ad-server",
+      "type": "networkNode",
+      "position": {
+        "x": 2857.379779029598,
+        "y": 1103.16172893344
+      },
+      "data": {
+        "label": "Windows AD DC (Enterprise)",
+        "type": "server",
+        "icon": "server",
+        "details": [
+          "Domain Controller"
+        ]
+      },
+      "measured": {
+        "width": 222,
+        "height": 116
+      },
+      "selected": false,
+      "dragging": false
+    },
+    {
+      "id": "truenas",
+      "type": "networkNode",
+      "position": {
+        "x": 3136.7921160945584,
+        "y": 1101.58086446672
+      },
+      "data": {
+        "label": "TrueNAS Core ZFS Primary Storage",
+        "type": "server",
+        "icon": "harddrive",
+        "details": [
+          "Data Archive"
+        ]
+      },
+      "measured": {
+        "width": 267,
+        "height": 116
+      },
+      "selected": false,
+      "dragging": false
+    },
+    {
+      "id": "wej backup-server",
+      "type": "networkNode",
+      "position": {
+        "x": 3731.744925044072,
+        "y": 1097.777467397683
+      },
+      "data": {
+        "label": "Wej Backup ",
+        "type": "server",
+        "icon": "harddrive",
+        "details": [
+          "Offsite Backups"
+        ]
+      },
+      "measured": {
+        "width": 140,
+        "height": 116
+      },
+      "selected": false,
+      "dragging": false
+    },
+    {
+      "id": "unknown-server",
+      "type": "networkNode",
+      "position": {
+        "x": 3493.0791490937586,
+        "y": 1100
+      },
+      "data": {
+        "label": "Unkonwn server",
+        "type": "server",
+        "icon": "server",
+        "details": [
+          "Air-Gapped Node"
+        ]
+      },
+      "measured": {
+        "width": 140,
+        "height": 116
+      },
+      "selected": false,
+      "dragging": false
+    },
+    {
+      "id": "cameras",
+      "type": "networkNode",
+      "position": {
+        "x": 2141.525258325605,
+        "y": 1636.2356120467703
+      },
+      "data": {
+        "label": " Surveillance Camera Network",
+        "type": "camera",
+        "icon": "camera",
+        "details": [
+          " IP Cameras"
+        ]
+      },
+      "measured": {
+        "width": 227,
+        "height": 116
+      },
+      "selected": false,
+      "dragging": false
+    }
+  ],
+  "edges": [
+    {
+      "id": "e-internet-transworld",
+      "source": "internet",
+      "target": "transworld",
+      "animated": true
+    },
+    {
+      "id": "e-internet-optix",
+      "source": "internet",
+      "target": "optix",
+      "animated": true
+    },
+    {
+      "id": "e-transworld-pfsense",
+      "source": "transworld",
+      "target": "pfsense"
+    },
+    {
+      "id": "e-pfsense-c1000",
+      "source": "pfsense",
+      "target": "cisco-1000"
+    },
+    {
+      "id": "e-optix-mikrotik",
+      "source": "optix",
+      "target": "mikrotik"
+    },
+    {
+      "id": "e-mikrotik-ceo-switch",
+      "source": "mikrotik",
+      "target": "ceo-switch"
+    },
+    {
+      "id": "e-ceo-switch-unifi",
+      "source": "ceo-switch",
+      "target": "unifi-ap"
+    },
+    {
+      "id": "e-unifi-ceo-devices",
+      "source": "unifi-ap",
+      "target": "ceo-devices"
+    },
+    {
+      "id": "e-c1000-ruckus",
+      "source": "cisco-1000",
+      "target": "ruckus-controller"
+    },
+    {
+      "id": "e-c1000-4948-1",
+      "source": "cisco-1000",
+      "target": "4948-1"
+    },
+    {
+      "id": "e-c1000-4948-2",
+      "source": "cisco-1000",
+      "target": "4948-2"
+    },
+    {
+      "id": "e-c1000-2960-1",
+      "source": "cisco-1000",
+      "target": "2960-1"
+    },
+    {
+      "id": "e-c1000-2960-2",
+      "source": "cisco-1000",
+      "target": "2960-2"
+    },
+    {
+      "id": "e-c1000-2960-3",
+      "source": "cisco-1000",
+      "target": "2960-3"
+    },
+    {
+      "id": "e-c1000-2960-4",
+      "source": "cisco-1000",
+      "target": "2960-4"
+    },
+    {
+      "id": "e-c1000-2960-5",
+      "source": "cisco-1000",
+      "target": "2960-5"
+    },
+    {
+      "id": "e-4948-office",
+      "source": "4948-1",
+      "target": "office-user"
+    },
+    {
+      "id": "e-2960-3-proxmox",
+      "source": "2960-3",
+      "target": "proxmox"
+    },
+    {
+      "id": "e-2960-3-ad",
+      "source": "2960-3",
+      "target": "ad-server"
+    },
+    {
+      "id": "e-2960-3-truenas",
+      "source": "2960-3",
+      "target": "truenas"
+    },
+    {
+      "id": "e-2960-3-backup",
+      "source": "2960-3",
+      "target": "backup-server"
+    },
+    {
+      "id": "e-2960-4-backup",
+      "source": "2960-4",
+      "target": "backup-server"
+    },
+    {
+      "type": "smoothstep",
+      "animated": false,
+      "style": {
+        "strokeWidth": 2,
+        "stroke": "#64748b"
+      },
+      "source": "4948-2",
+      "target": "office-user",
+      "id": "xy-edge__4948-2-office-user"
+    },
+    {
+      "type": "smoothstep",
+      "animated": false,
+      "style": {
+        "strokeWidth": 2,
+        "stroke": "#64748b"
+      },
+      "source": "2960-3",
+      "target": "unknown-server",
+      "id": "xy-edge__2960-3-unknown-server"
+    },
+    {
+      "type": "smoothstep",
+      "animated": false,
+      "style": {
+        "strokeWidth": 2,
+        "stroke": "#64748b"
+      },
+      "source": "2960-3",
+      "target": "wej backup-server",
+      "id": "xy-edge__2960-3-wej backup-server"
+    },
+    {
+      "type": "smoothstep",
+      "animated": false,
+      "style": {
+        "strokeWidth": 2,
+        "stroke": "#64748b"
+      },
+      "source": "2960-5",
+      "target": "nvr1",
+      "id": "xy-edge__2960-5-nvr1"
+    },
+    {
+      "type": "smoothstep",
+      "animated": false,
+      "style": {
+        "strokeWidth": 2,
+        "stroke": "#64748b"
+      },
+      "source": "2960-5",
+      "target": "nvr2",
+      "id": "xy-edge__2960-5-nvr2"
+    },
+    {
+      "type": "smoothstep",
+      "animated": false,
+      "style": {
+        "strokeWidth": 2,
+        "stroke": "#64748b"
+      },
+      "source": "2960-5",
+      "target": "cameras",
+      "id": "xy-edge__2960-5-cameras"
+    },
+    {
+      "type": "smoothstep",
+      "animated": false,
+      "style": {
+        "strokeWidth": 2,
+        "stroke": "#64748b"
+      },
+      "source": "2960-4",
+      "target": "office-user",
+      "id": "xy-edge__2960-4-office-user"
+    },
+    {
+      "type": "smoothstep",
+      "animated": false,
+      "style": {
+        "strokeWidth": 2,
+        "stroke": "#64748b"
+      },
+      "source": "2960-1",
+      "target": "office-user",
+      "id": "xy-edge__2960-1-office-user"
+    },
+    {
+      "type": "smoothstep",
+      "animated": false,
+      "style": {
+        "strokeWidth": 2,
+        "stroke": "#64748b"
+      },
+      "source": "2960-2",
+      "target": "office-user",
+      "id": "xy-edge__2960-2-office-user"
+    },
+    {
+      "type": "smoothstep",
+      "animated": false,
+      "style": {
+        "strokeWidth": 2,
+        "stroke": "#64748b"
+      },
+      "source": "cisco-1000",
+      "target": "ruckus-aps-5",
+      "id": "xy-edge__cisco-1000-ruckus-aps-5"
+    }
+  ]
+}

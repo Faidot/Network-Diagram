@@ -1,0 +1,155 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --radius: 0.625rem;
+  --background: #ffffff;
+  --foreground: #0a0a0a;
+  --card: #ffffff;
+  --card-foreground: #0a0a0a;
+  --popover: #ffffff;
+  --popover-foreground: #0a0a0a;
+  --primary: #171717;
+  --primary-foreground: #fafafa;
+  --secondary: #f5f5f5;
+  --secondary-foreground: #171717;
+  --muted: #f5f5f5;
+  --muted-foreground: #737373;
+  --accent: #f5f5f5;
+  --accent-foreground: #171717;
+  --destructive: #ef4444;
+  --border: #e5e5e5;
+  --input: #e5e5e5;
+  --ring: #a3a3a3;
+}
+
+.dark {
+  --background: #0a0a0a;
+  --foreground: #fafafa;
+  --card: #171717;
+  --card-foreground: #fafafa;
+  --popover: #171717;
+  --popover-foreground: #fafafa;
+  --primary: #e5e5e5;
+  --primary-foreground: #171717;
+  --secondary: #262626;
+  --secondary-foreground: #fafafa;
+  --muted: #262626;
+  --muted-foreground: #a3a3a3;
+  --accent: #262626;
+  --accent-foreground: #fafafa;
+  --destructive: #dc2626;
+  --border: rgba(255, 255, 255, 0.1);
+  --input: rgba(255, 255, 255, 0.15);
+  --ring: #737373;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+/* Network Diagram Styles */
+.network-node {
+  @apply rounded-lg border-2 shadow-lg transition-all duration-200;
+}
+
+.network-node:hover {
+  @apply shadow-xl scale-105;
+}
+
+.node-internet {
+  @apply bg-gradient-to-br from-blue-500 to-blue-700 border-blue-400 text-white;
+}
+
+.node-router {
+  @apply bg-gradient-to-br from-amber-500 to-amber-700 border-amber-400 text-white;
+}
+
+.node-firewall {
+  @apply bg-gradient-to-br from-red-500 to-red-700 border-red-400 text-white;
+}
+
+.node-switch {
+  @apply bg-gradient-to-br from-emerald-500 to-emerald-700 border-emerald-400 text-white;
+}
+
+.node-ap {
+  @apply bg-gradient-to-br from-purple-500 to-purple-700 border-purple-400 text-white;
+}
+
+.node-server {
+  @apply bg-gradient-to-br from-cyan-500 to-cyan-700 border-cyan-400 text-white;
+}
+
+.node-nvr {
+  @apply bg-gradient-to-br from-orange-500 to-orange-700 border-orange-400 text-white;
+}
+
+.node-camera {
+  @apply bg-gradient-to-br from-gray-500 to-gray-700 border-gray-400 text-white;
+}
+
+.node-user {
+  @apply bg-gradient-to-br from-indigo-500 to-indigo-700 border-indigo-400 text-white;
+}
+
+.node-controller {
+  @apply bg-gradient-to-br from-pink-500 to-pink-700 border-pink-400 text-white;
+}
+
+/* React Flow Custom Styles */
+.react-flow__node {
+  @apply border-0 bg-transparent;
+}
+
+.react-flow__edge-path {
+  @apply stroke-gray-400 stroke-2;
+}
+
+.react-flow__edge.selected .react-flow__edge-path {
+  @apply stroke-blue-500;
+}
+
+.react-flow__controls {
+  @apply shadow-lg;
+}
+
+.react-flow__controls-button {
+  @apply border-gray-300 bg-white hover:bg-gray-100;
+}
+
+.react-flow__minimap {
+  @apply rounded-lg shadow-lg border border-gray-200;
+}
+
+/* Export Button Animation */
+@keyframes pulse-glow {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(59, 130, 246, 0.5);
+  }
+  50% {
+    box-shadow: 0 0 0 10px rgba(59, 130, 246, 0);
+  }
+}
+
+.export-btn {
+  animation: pulse-glow 2s infinite;
+}
+
+/* Legend Styles */
+.legend-item {
+  @apply flex items-center gap-2 text-sm;
+}
+
+.legend-color {
+  @apply w-4 h-4 rounded;
+}
